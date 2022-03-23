@@ -1,1 +1,1 @@
-[Reporte Metadatos](Downloads (file://LAPTOP-529QHFU9/Users/Ramiro%20Villegas/Downloads))
+[Reporte Metadatos](https://drive.google.com/drive/folders/1g-grLI-N6ZXcdMHj-iobT8hJgqbryc4J?hl=es)oads))
